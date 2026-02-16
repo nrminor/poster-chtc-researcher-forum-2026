@@ -1,0 +1,19 @@
+di2017nextflow:
+  type: article
+  title: Nextflow enables reproducible computational workflows
+  author:
+  - Di Tommaso, Paolo
+  - Chatzou, Maria
+  - Floden, Evan W
+  - Barja, Pablo Prieto
+  - Palumbo, Emilio
+  - Notredame, Cedric
+  date: 2017
+  page-range: 316-319
+  parent:
+    type: periodical
+    title: Nature biotechnology
+    publisher: Nature Publishing Group US New York
+    issue: 4
+    volume: 35
+

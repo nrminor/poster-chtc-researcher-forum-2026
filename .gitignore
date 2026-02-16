@@ -1,0 +1,13 @@
+*
+
+!.gitignore
+!citations.bib
+!citations.yaml
+!LICENSE
+!poster.pdf
+!poster.typ
+!README.md
+
+!/assets
+!/assets/*.png
+!/assets/*.svg
